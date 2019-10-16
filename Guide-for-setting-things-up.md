@@ -33,8 +33,8 @@
 
 ### Steps to run:
 1. Export your **client_key, client_secret** and the name of the **subreddit** you want as environment variables.
-> `export REDDIT_APP_KEY=<client_key>`
-> `export REDDIT_APP_SECRET=<client_secret>`
-> `export SUBREDDIT=<name of subreddit of your choice>`
+> * `export REDDIT_APP_KEY=<client_key>`
+> * `export REDDIT_APP_SECRET=<client_secret>`
+> * `export SUBREDDIT=<name of subreddit of your choice>`
 2. Now that you're done with everything, run the following command to get the script running:
 > `python main.py`
