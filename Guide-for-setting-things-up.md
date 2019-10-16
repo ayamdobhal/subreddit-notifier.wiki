@@ -6,6 +6,7 @@
 ### Prerequisites:
 1. An Android device.
 2. Termux. Get it from [Google Play](https://play.google.com/store/apps/details?id=com.termux) or [F-Droid](https://f-droid.org/repository/browse/?fdid=com.termux).
+3. Termux-API. Get it from [Google Play](https://play.google.com/store/apps/details?id=com.termux.api) or [F-Droid](https://f-droid.org/en/packages/com.termux.api/).
 
 
 ### Steps for installation:
